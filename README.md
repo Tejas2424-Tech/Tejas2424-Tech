@@ -1,132 +1,114 @@
-<div align="center">
-<img src="" align="center" style="width: 100%" />
-</div>  
-  
+# Tejas Patil
 
-### <div align="center">AI & Software Engineer building intelligent solutions and scalable applications. Experienced in full-stack development.</div>  
-  
+### AI Engineer | Software Developer | Open-Source Contributor
 
-- 🔭 I’m currently working on [QueryMind](https://github.com/Tejas2424-Tech/QueryMind)  
-  
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+Intelligent+Software+Solutions;Engineering+Scalable+Backend+Systems;Exploring+LLMs%2C+RAG+%26+AI+Agents;Turning+Ideas+Into+Real-World+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=700\&lines=Building+Intelligent+Software+Solutions;Engineering+Scalable+Backend+Systems;Exploring+LLMs%2C+RAG+%26+AI+Agents;Turning+Ideas+Into+Real-World+Products)" alt="Typing SVG" /> \</p>
 
-- 🌱 I’m currently learning AI  
-  
+\<p align="center">   \<a href="[https://github.com/Tejas2424-Tech](https://github.com/Tejas2424-Tech)">     \<img src="[https://img.shields.io/badge/GitHub-Tejas2424--Tech-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Tejas2424--Tech-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/tejas-patil-576a51291/](https://www.linkedin.com/in/tejas-patil-576a51291/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
-- ❓ Ask me about anything related to MERN stack and related technologies  
-  
+---
 
-- ⚡ Fun fact: I use tabs over spaces  
-  
+## About Me
 
-<br/>  
+I'm a Computer Science Engineering student focused on building intelligent applications, scalable software systems, and practical AI-powered solutions.
 
+I enjoy working across the software development lifecycle — from designing system architecture and building backend services to integrating AI capabilities and deploying applications.
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
+- 🤖 Exploring Artificial Intelligence, LLMs, RAG and AI agents.
+- 💻 Building full-stack applications and backend systems.
+- 🧠 Interested in NLP, machine learning and intelligent automation.
+- 🌱 Continuously learning through real-world engineering and open-source contributions.
+- 🎯 Focused on writing maintainable code and solving practical problems.
 
+**My approach:** Build things that work, understand how they work, and make them better.
 
+---
 
-### Frontend  
-<div align="center">  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.electronjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/electron-original.svg" alt="Electron" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/adobe_illustrator-icon.svg" alt="Illustrator" height="50" /></a>  
-<a href="https://www.chartjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/logo-title.svg" alt="Chart.js" height="50" /></a>  
-</div>
+## Technical Expertise
 
-</td><td valign="top" width="33%">
+### AI & Machine Learning
 
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,pytorch](https://skillicons.dev/icons?i=python,pytorch)" /> \</p>
 
+`LLMs` `Retrieval-Augmented Generation` `Embeddings` `Semantic Search` `NLP` `AI Integration`
 
-### Backend  
-<div align="center">  
-<a href="https://www.cplusplus.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" alt="C++" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<a href="https://www.php.net/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/php-original.svg" alt="PHP" height="50" /></a>  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://www.nginx.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" alt="Nginx" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://expressjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg" alt="Express.js" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://redux.js.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redux-original.svg" alt="Redux" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-<a href="https://aws.amazon.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="50" /></a>  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-<a href="https://www.java.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" height="50" /></a>  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://www.oracle.com/in/index.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/oracle-original.svg" alt="Oracle" height="50" /></a>  
-<a href="https://mariadb.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mariadb.png" alt="Maria DB" height="50" /></a>  
-<a href="https://pytorch.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/pytorch-icon.svg" alt="pytorch" height="50" /></a>  
-</div>
+### Frontend Development
 
-</td><td valign="top" width="33%">
+\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,js,ts,bootstrap,redux](https://skillicons.dev/icons?i=react,nextjs,html,css,js,ts,bootstrap,redux)" /> \</p>
 
+### Backend Development
 
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,python,fastapi,django,php,java](https://skillicons.dev/icons?i=nodejs,express,python,fastapi,django,php,java)" /> \</p>
 
-### DevOps  
-<div align="center">  
-<a href="https://aws.amazon.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="50" /></a>  
-<a href="https://cloud.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/google_cloud-icon.svg" alt="GCP" height="50" /></a>  
-<a href="https://kubernetes.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" alt="Kubernetes" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-</div>
+### Databases & Infrastructure
 
-</td></tr></table>  
+\<p>   \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,redis](https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,redis)" /> \</p>
 
-<br/>  
+### Cloud & Developer Tools
 
+\<p>   \<img src="[https://skillicons.dev/icons?i=aws,docker,git,github,linux,bash,vscode](https://skillicons.dev/icons?i=aws,docker,git,github,linux,bash,vscode)" /> \</p>
 
-## Connect with me  
-<div align="center">
-<a href="https://github.com/https://github.com/Tejas2424-Tech" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/tejas-patil-576a51291/" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
+---
 
-<br/>  
+## Featured Projects
 
+### 🚀 QueryMind
 
-## Github Stats  
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=Tejas2424-Tech&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
+**Natural Language to SQL Intelligence**
 
-<br/>  
+An AI-powered application designed to translate natural language questions into SQL queries, making database interaction more accessible.
 
+[View Repository](https://github.com/Tejas2424-Tech/QueryMind)
 
-## Recent Blog Posts  
-<!-- BLOG-POST-LIST:START -->  
-If things goes well, this section should automatically be replaced by a list of your blog posts after you commit your readme file. 
-<!-- BLOG-POST-LIST:END -->  
+### ⚖️ LEXORA
 
-<br/>  
+**AI-Powered Legal Research & Compliance Platform**
 
-<div align="center"><img src="https://rishavanand.github.io/static/images/spotify-readme-example.svg" /></div>  
+A full-stack RAG application that enables document-based question answering with contextual retrieval and source citations.
 
-<br/>  
+[View Repository](https://github.com/Tejas2424-Tech/LEXORA)
 
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=rishavanand&&style=flat-square" align="center" />
-</div>  
-  
+### 🤟 SignBridge
 
-<br/>  
+**Indian Sign Language Technology**
 
-<div align="center"></div>
-<br />
+An initiative focused on making communication more accessible through Indian Sign Language technology.
 
-----
-<div align="center">Generated using <a href="https://profilinator.rishav.dev/" target="_blank">Github Profilinator</a></div>
+[Explore My GitHub](https://github.com/Tejas2424-Tech)
+
+---
+
+## Open Source & Community
+
+I believe open-source software is one of the best ways to learn engineering at scale.
+
+- Exploring Google Summer of Code (GSoC).
+- Contributing to community-driven software projects.
+- Learning collaborative development, code reviews and engineering workflows.
+
+---
+
+## GitHub Analytics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Tejas2424-Tech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Tejas2424-Tech\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Tejas2424-Tech&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Tejas2424-Tech\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Tejas2424-Tech&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Tejas2424-Tech\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Tejas2424-Tech&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Tejas2424-Tech\&theme=tokyo-night\&hide_border=true)" width="95%" />
+\</p>
+
+---
+
+## Let's Connect
+
+I'm always interested in discussing software engineering, artificial intelligence, open-source development and interesting technical ideas.
+
+\<p align="center">   \<a href="[https://github.com/Tejas2424-Tech](https://github.com/Tejas2424-Tech)">GitHub\</a> •   \<a href="[https://www.linkedin.com/in/tejas-patil-576a51291/](https://www.linkedin.com/in/tejas-patil-576a51291/)">LinkedIn\</a> •   \<a href="mailto\:YOUR_EMAIL">Email\</a> \</p>
+
+\<p align="center">   \<i>Building today. Engineering tomorrow.\</i> \</p>
